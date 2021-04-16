@@ -6,4 +6,4 @@
 
 **Important links**
 
-* Simple programming guide 
+* Simple programming guide - [link](https://github.com/kucharjak/dungeon-crawler/wiki/Simple-programming-guide)
