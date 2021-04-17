@@ -1,12 +1,10 @@
 **What is this?**
 
-Collection of simple instruction to write my game in godot.
+Collection of simple instructions to write my game in godot. It emerged from an intense brainstorming, which took roughly few minutes. 
 
 **Why?**
 
-These instructions emerged from an intense brainstorming, which took roughly few minutes. 
-
-They were written to help me with decision making about project acrchitecture and programming style.
+These instructions were written to help me with decision making about project acrchitecture and programming style.
 
 **Which instructions?**
 
